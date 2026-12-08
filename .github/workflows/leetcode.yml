@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: gufran21/LeetCodeProfileGenerator@v1
+      - uses: gufran21/LeetCodeProfileGenerator@v0.3
         with:
           username: 'lakshyaraj2006'  # 👈 Replace with your LeetCode username
           theme: 'github_dark'
