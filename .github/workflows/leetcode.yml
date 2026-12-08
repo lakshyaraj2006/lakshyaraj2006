@@ -1,0 +1,22 @@
+name: LeetCode Stats
+
+on:
+  schedule:
+    - cron: '0 0 * * *'  # Daily at midnight
+  workflow_dispatch:
+
+jobs:
+  leetcode:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: gufran21/LeetCodeProfileGenerator@v1
+        with:
+          username: 'lakshyaraj2006'  # 👈 Replace with your LeetCode username
+          theme: 'github_dark'
+          generate_dashboard: 'true'  # 👈 Enable cards you want generated
+          generate_stats: 'true'
+          generate_streak: 'true'
