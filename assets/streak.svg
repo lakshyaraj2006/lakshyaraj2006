@@ -34,8 +34,8 @@
 <line x1="22" y1="130" x2="438" y2="130" stroke="#21262d" stroke-width="1"/>
 <text x="22" y="154" font-size="13" fill="#e6edf3" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="bold">Monthly Activity</text>
 <line x1="37" y1="211.5" x2="423" y2="211.5" stroke="#21262d" stroke-width="0.5" stroke-dasharray="4,4"/>
-<path d="M 37.0,202.9 C 49.9,210.1 88.5,241.3 114.2,245.8 C 139.9,250.4 165.7,242.7 191.4,230.4 C 217.1,218.1 242.9,172.9 268.6,172.0 C 294.3,171.1 320.1,218.1 345.8,225.2 C 371.5,232.4 410.1,216.7 423.0,214.9 L 423.0,251.0 L 37.0,251.0 Z" fill="url(#monthly_chart_grad)"/>
-<path d="M 37.0,202.9 C 49.9,210.1 88.5,241.3 114.2,245.8 C 139.9,250.4 165.7,242.7 191.4,230.4 C 217.1,218.1 242.9,172.9 268.6,172.0 C 294.3,171.1 320.1,218.1 345.8,225.2 C 371.5,232.4 410.1,216.7 423.0,214.9" fill="none" stroke="#ffa116" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 37.0,202.9 C 49.9,210.1 88.5,241.3 114.2,245.8 C 139.9,250.4 165.7,242.7 191.4,230.4 C 217.1,218.1 242.9,172.9 268.6,172.0 C 294.3,171.1 320.1,218.4 345.8,225.2 C 371.5,232.1 410.1,215.2 423.0,213.2 L 423.0,251.0 L 37.0,251.0 Z" fill="url(#monthly_chart_grad)"/>
+<path d="M 37.0,202.9 C 49.9,210.1 88.5,241.3 114.2,245.8 C 139.9,250.4 165.7,242.7 191.4,230.4 C 217.1,218.1 242.9,172.9 268.6,172.0 C 294.3,171.1 320.1,218.4 345.8,225.2 C 371.5,232.1 410.1,215.2 423.0,213.2" fill="none" stroke="#ffa116" stroke-width="2.5" stroke-linecap="round"/>
 <text x="37.0" y="267" font-size="10" fill="#8b949e" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="normal" text-anchor="middle">Jul</text>
 <circle cx="37.0" cy="202.9" r="3.0" fill="#e6edf3"><title>Jul: 28 submissions</title></circle>
 <text x="37.0" y="195.91304347826087" font-size="9" fill="#c9d1d9" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="500" text-anchor="middle">28</text>
@@ -52,7 +52,7 @@
 <circle cx="345.8" cy="225.2" r="3.0" fill="#e6edf3"><title>Nov: 15 submissions</title></circle>
 <text x="345.8" y="218.23913043478262" font-size="9" fill="#c9d1d9" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="500" text-anchor="middle">15</text>
 <text x="423.0" y="267" font-size="10" fill="#8b949e" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="normal" text-anchor="middle">Dec</text>
-<circle cx="423.0" cy="214.9" r="3.0" fill="#e6edf3"><title>Dec: 21 submissions</title></circle>
-<text x="423.0" y="207.93478260869566" font-size="9" fill="#c9d1d9" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="500" text-anchor="middle">21</text>
+<circle cx="423.0" cy="213.2" r="3.0" fill="#e6edf3"><title>Dec: 22 submissions</title></circle>
+<text x="423.0" y="206.2173913043478" font-size="9" fill="#c9d1d9" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="500" text-anchor="middle">22</text>
 </g>
 </svg>
