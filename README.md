@@ -4,20 +4,26 @@
 ![Typing](https://readme-typing-svg.herokuapp.com?font=MonoLisa&letterSpacing=&duration=2000&pause=800&width=435&lines=Frontend+Developer;Backend+Developer;Full+Stack+Web+Developer;MERN+Stack+Enthusiast;Databases;Version+Control)
 
 ---
-
 ## 📊 GitHub Stats
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=lakshyaraj2006)
+<img src="./assets/gh-streak.svg" alt="GitHub Streak">
+
+-----
+
+## 🧩 LeetCode Stats
+
+<img src="./assets/leetcode/dashboard.svg" alt="LeetCode Unified Dashboard">
+
 -----
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently working on **[StudyRoom](https://github.com/lakshyaraj2006/studyroom)**
-- 🌱 Learning **Angular** and **Data Science**
-- 👨‍💻 Portfolio: **[lakshyarajdash.vercel.app](https://lakshyarajdash.vercel.app/)**
+- 🔭 Currently working on **Nothing**
+- 🌱 Learning **Angular** and **Machine Learning**
+- 👨‍💻 Portfolio: **[Click Here](https://lakshyaraj.dev/)**
 - 💬 Ask me about **JavaScript** and **Python**
 - 📫 Reach me at **dashlakshyaraj2006@gmail.com**
-- 📄 Resume: **[View PDF](https://lakshyarajdash.vercel.app/docs/resume.pdf)**
+- 📄 Resume: **[Click Here](https://lakshyaraj.dev/docs/resume.pdf)**
 
 -----
 

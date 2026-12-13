@@ -1,0 +1,23 @@
+name: LeetCode Stats
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+jobs:
+  leetcode:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: gufran21/LeetCodeProfileGenerator@v0.3
+        with:
+          username: 'lakshyaraj2006' 
+          theme: 'github_dark'
+          output_dir: 'assets/leetcode'
+          generate_dashboard: 'true'
+          generate_stats: 'true'
+          generate_streak: 'true'
