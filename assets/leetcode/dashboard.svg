@@ -165,18 +165,18 @@
 
 <g class="phase p1">
 <circle cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#00b8a3" stroke-opacity="0.22" stroke-width="8" stroke-dasharray="63.1 345.3" stroke-dashoffset="-0.0" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
-<circle cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#ffc01e" stroke-opacity="0.22" stroke-width="8" stroke-dasharray="139.3 269.1" stroke-dashoffset="-77.1" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
-<circle cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#ff375f" stroke-opacity="0.22" stroke-width="8" stroke-dasharray="64.6 343.9" stroke-dashoffset="-230.4" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
+<circle cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#ffc01e" stroke-opacity="0.22" stroke-width="8" stroke-dasharray="139.2 269.2" stroke-dashoffset="-77.1" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
+<circle cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#ff375f" stroke-opacity="0.22" stroke-width="8" stroke-dasharray="64.6 343.8" stroke-dashoffset="-230.4" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
 <circle class="rise-easy-comb" cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#00b8a3" stroke-width="8" stroke-dasharray="0.0 408.4" stroke-dashoffset="-0.0" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
 <circle class="rise-med-comb" cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#ffc01e" stroke-width="8" stroke-dasharray="0.0 408.4" stroke-dashoffset="-77.1" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
 <circle class="rise-hard-comb" cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#ff375f" stroke-width="8" stroke-dasharray="0.0 408.4" stroke-dashoffset="-230.4" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
-<text x="135.0" y="103.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" text-anchor="middle"><tspan font-size="22" font-weight="bold" fill="#e6edf3">268</tspan><tspan font-size="14" font-weight="normal" fill="#8b949e">/4,156</tspan></text>
+<text x="135.0" y="103.0" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" text-anchor="middle"><tspan font-size="22" font-weight="bold" fill="#e6edf3">268</tspan><tspan font-size="14" font-weight="normal" fill="#8b949e">/4,157</tspan></text>
 <text x="135.0" y="123.0" font-size="12" fill="#00b8a3" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="600" text-anchor="middle">✔ Solved</text>
 </g>
 <g class="phase p2">
 <circle cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#00b8a3" stroke-opacity="0.22" stroke-width="8" stroke-dasharray="63.1 345.3" stroke-dashoffset="-0.0" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
-<circle cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#ffc01e" stroke-opacity="0.22" stroke-width="8" stroke-dasharray="139.3 269.1" stroke-dashoffset="-77.1" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
-<circle cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#ff375f" stroke-opacity="0.22" stroke-width="8" stroke-dasharray="64.6 343.9" stroke-dashoffset="-230.4" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
+<circle cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#ffc01e" stroke-opacity="0.22" stroke-width="8" stroke-dasharray="139.2 269.2" stroke-dashoffset="-77.1" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
+<circle cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#ff375f" stroke-opacity="0.22" stroke-width="8" stroke-dasharray="64.6 343.8" stroke-dashoffset="-230.4" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
 <circle cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#00b8a3" stroke-width="8" stroke-dasharray="4.7 403.7" stroke-dashoffset="-0.0" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
 <circle cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#ffc01e" stroke-width="8" stroke-dasharray="10.5 397.9" stroke-dashoffset="-77.1" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
 <circle cx="135.0" cy="105.0" r="65.0" fill="none" stroke="#ff375f" stroke-width="8" stroke-dasharray="2.1 406.4" stroke-dashoffset="-230.4" stroke-linecap="round" transform="rotate(140 135.0 105.0)"/>
@@ -212,7 +212,7 @@
 <text x="345.0" y="117" font-size="12" fill="#c9d1d9" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="bold" text-anchor="middle">163/2168</text>
 <rect x="265" y="138" width="160" height="44" rx="8" fill="#21262d" fill-opacity="0.5" stroke="#30363d" stroke-width="0.5"/>
 <text x="345.0" y="154" font-size="12" fill="#ff375f" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="bold" text-anchor="middle">Hard</text>
-<text x="345.0" y="171" font-size="12" fill="#c9d1d9" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="bold" text-anchor="middle">32/1005</text>
+<text x="345.0" y="171" font-size="12" fill="#c9d1d9" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="bold" text-anchor="middle">32/1006</text>
 </g>
 <rect x="468" y="232" width="436" height="210" rx="10" fill="#21262d" fill-opacity="0.35" stroke="#30363d" stroke-width="0.8"/>
 <g id="dash_section_streak" transform="translate(468, 232) scale(0.94783, 0.71186)">
@@ -641,6 +641,7 @@
 <rect x="780" y="77" width="11" height="11" rx="2" fill="#39d353"><title>Dec 27, 2026: 10 submissions</title></rect>
 <rect x="780" y="91" width="11" height="11" rx="2" fill="#006d32"><title>Dec 28, 2026: 6 submissions</title></rect>
 <rect x="780" y="105" width="11" height="11" rx="2" fill="#26a641"><title>Dec 29, 2026: 7 submissions</title></rect>
+<rect x="780" y="119" width="11" height="11" rx="2" fill="#161b22"><title>Dec 30, 2026: 0 submissions</title></rect>
 <text x="629" y="197" font-size="9" fill="#8b949e" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, sans-serif" font-weight="normal">Less</text>
 <rect x="661" y="188" width="11" height="11" rx="2" fill="#161b22"/>
 <rect x="675" y="188" width="11" height="11" rx="2" fill="#0e4429"/>
